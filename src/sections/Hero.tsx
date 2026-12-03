@@ -99,15 +99,7 @@ function Hero() {
                     </h2>
 
                     <p className="text-gray-400 text-lg leading-relaxed mt-6 max-w-xl">
-                        Ingeniero de Sistemas especializado en desarrollo de
-                        software, arquitectura frontend y construcción de
-                        Design Systems. Experiencia con Angular, React,
-                        Stencil, TypeScript y JavaScript, desarrollando
-                        componentes reutilizables para plataformas web y
-                        móviles. Conocimientos en backend con Java y
-                        Spring Boot, APIs REST, bases de datos SQL,
-                        automatización CI/CD y análisis de datos con Python
-                        y Power BI.
+                        Ingeniero de Sistemas con experiencia en desarrollo de software y construcción de soluciones web Full Stack, especializado en Angular, React, TypeScript y JavaScript. Experiencia en arquitectura frontend y Design Systems, con desarrollo de más de 50 componentes web adoptados por más de 15 equipos internos. Experiencia en desarrollo backend con Java, Spring Boot, APIs REST y bases de datos SQL, además de pruebas unitarias, automatización CI/CD y análisis de datos con Python y Power BI.
                     </p>
 
                     <div className="flex flex-wrap gap-4 mt-10">
@@ -164,15 +156,15 @@ function Hero() {
                     <div className="relative w-80 h-80">
                         <div
                             className={`absolute inset-0 rounded-full border border-blue-500/30 ${shouldReduceMotion
-                                    ? ''
-                                    : 'animate-[spin_20s_linear_infinite]'
+                                ? ''
+                                : 'animate-[spin_20s_linear_infinite]'
                                 }`}
                         />
 
                         <div
                             className={`absolute inset-8 rounded-full border border-purple-500/30 ${shouldReduceMotion
-                                    ? ''
-                                    : 'animate-[spin_15s_linear_infinite_reverse]'
+                                ? ''
+                                : 'animate-[spin_15s_linear_infinite_reverse]'
                                 }`}
                         />
 

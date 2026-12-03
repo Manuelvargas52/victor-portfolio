@@ -80,38 +80,7 @@ const projects: Project[] = [
         ],
     },
 
-    {
-        id: 2,
-        title: 'Dashboard de analítica',
-        category: 'Frontend',
 
-        description:
-            'Panel de visualización de información diseñado para presentar indicadores, métricas y datos de negocio mediante una interfaz organizada y componentes reutilizables.',
-
-        technologies: [
-            'React',
-            'TypeScript',
-            'Tailwind CSS',
-        ],
-
-        frontend:
-            'Interfaz responsive con tarjetas de indicadores, organización visual de información y componentes reutilizables para facilitar la consulta de métricas.',
-
-        backend:
-            'Estructura preparada para integrarse con servicios y APIs externas que proporcionen información para los indicadores del dashboard.',
-
-        image: '/projects/dashboard.png',
-
-        github: '',
-        demo: '',
-
-        highlights: [
-            'Visualización de indicadores',
-            'Componentes reutilizables',
-            'Diseño responsive',
-            'Organización de información',
-        ],
-    },
 ];
 
 // ======================================================
