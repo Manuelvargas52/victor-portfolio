@@ -25,7 +25,7 @@ const stats = [
         icon: Image,
     },
     {
-        value: '+15',
+        value: '+50',
         label: 'Equipos adoptaron el Design System',
         icon: Users,
     },
